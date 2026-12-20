@@ -10,9 +10,9 @@ A question behind his interest in Coefficient Giving is how to spot a promising 
 
 The scientist in the story can master any field, remembers everything and runs on two hours of sleep. The person writing him knows that AI safety takes a team. That tension drives an ongoing VTuber design experiment. In one proposed version, his coat confidently acts out his next thought before he has checked whether it makes sense.
 
-### Вадик Ботан
+### Vadik Nerd (Вадик Ботан)
 
-The name on the music experiments. Russian-language vocals, alternative guitar, electronic production and playful intellectual comedy meet here. One ambition is to make заумка a recognizable speaking style. A grand argument should sound precise right up to the moment the speaker accidentally makes himself the punchline.
+Vadik Nerd is the English name for Вадик Ботан, the artist behind the music experiments. Russian-language vocals, alternative guitar, electronic production and playful intellectual comedy meet here. One ambition is to make заумка a recognizable speaking style. A grand argument should sound precise right up to the moment the speaker accidentally makes himself the punchline.
 
 ## Projects
 

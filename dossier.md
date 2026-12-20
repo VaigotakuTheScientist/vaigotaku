@@ -45,7 +45,7 @@ The material comes from accessible conversation history and remembered project d
 
 ### Technology and authorship
 
-**[F]** He uses AI to make things, then often comes back to understand how they work. He has asked to learn Python step by step, pressed on why a module behaves differently when imported, worked through CSS motion and wanted AI authorship acknowledged in school documentation. He works with FL Studio, AI music tools, recordings of his own voice and iterative mixes. He cares about vocal timing, how the recording sounds, and whether the artwork survives the journey to his phone. He has used **Вадик Ботан** as artist metadata.
+**[F]** He uses AI to make things, then often comes back to understand how they work. He has asked to learn Python step by step, pressed on why a module behaves differently when imported, worked through CSS motion and wanted AI authorship acknowledged in school documentation. He works with FL Studio, AI music tools, recordings of his own voice and iterative mixes. He cares about vocal timing, how the recording sounds, and whether the artwork survives the journey to his phone. He has used **Vadik Nerd (Вадик Ботан)** as artist metadata.
 
 **[P]** The last metre matters. A reading project becomes a question about arrow keys and where a chapter should start. An event search becomes a question about which calendar it reaches and whether the colour means “still needs review.” A song becomes a question about the album field. A capture setup becomes a request to exchange two windows with one key.
 
@@ -212,7 +212,7 @@ All names, colours, costumes and supernatural mechanics here are proposals. The 
 
 **Fit [I].** The control case for real likeness and credibility. Strong for conversation and quiet coworking. Weakest as a tiny anonymous thumbnail unless his current avatar has an inheritable graphic mark.
 
-### B · Вадик Ботан, the Take That Got Away — club vocalist
+### B · Vadik Nerd (Вадик Ботан), the Take That Got Away — club vocalist
 
 **Shape and face.** Compact triangular shoulder line, short jacket, very long trouser break and one oversized wired earpiece. Tumbled brown shag with blackberry underlights. Wet graphite eyes with one warm rectangular reflection like a phone screen.
 

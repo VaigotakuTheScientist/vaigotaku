@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vadym Sulzhenko — Personal atlas</title>
-<meta name="description" content="Vadym Sulzhenko on AI safety, grantmaking and the creative worlds of Vaigotaku and Вадик Ботан.">
+<meta name="description" content="Vadym Sulzhenko on AI safety, grantmaking and the creative worlds of Vaigotaku and Vadik Nerd (Вадик Ботан).">
 <style>
 *{box-sizing:border-box}html{--ink:#152638;--blue:#144dcc;--paper:#f8f6ef;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,sans-serif}
 body{max-width:1340px;margin:auto;padding:0 6%}header,nav,footer,.row,.keys{display:flex;align-items:center;justify-content:space-between;gap:22px}
@@ -26,6 +26,7 @@ summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var
 article{max-width:790px;margin:30px auto 64px;overflow-wrap:anywhere}article h3{font-size:29px;letter-spacing:-.025em;margin:38px 0 15px}
 article a{color:var(--blue)}article p,li{margin:0 0 1em}hr{display:none}.scroll{overflow:auto}table{border-collapse:collapse;font-size:15px;min-width:560px}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccd1d6;vertical-align:top}blockquote{margin:24px 0;border-left:3px solid var(--blue);padding-left:22px;font:24px/1.4 Georgia}footer{padding:26px 0 44px;border-top:1px solid;flex-wrap:wrap}
 @media(max-width:750px){header{height:70px}nav{gap:13px;font-size:13px}nav a:first-child{display:none}.brand{font-size:17px}.brand span{margin-right:3px}.hero{grid-template-columns:1fr;padding:40px 0 22px}h1{font-size:clamp(52px,15vw,86px);margin:18px 0}.intro{margin-bottom:14px;min-height:0}figure{max-width:340px;margin:5px auto;width:85%}.keys button{padding:12px 4px;font-size:clamp(15px,4vw,22px);align-self:stretch}.keys button span{font-size:9px;letter-spacing:0}#archive{padding-top:46px}.row{gap:15px}input{width:100%}figcaption{font-size:9px}footer{gap:12px}}
+.keys i{display:inline-block;font:italic .65em Georgia;color:#546476}@media(max-width:750px){.keys i{display:block;font-size:12px}}
 </style>
 <header id="top"><a class="brand" href="#top"><span>✳</span> Personal atlas</a><nav><a href="#projects">Projects</a><a href="#archive">Index</a><a href="https://github.com/VaigotakuTheScientist/vaigotaku">GitHub ↗</a></nav></header>
 <main><section class="hero"><div aria-live="polite"><div class="eyebrow" id="label">Malmö, Sweden</div>
@@ -36,7 +37,7 @@ article a{color:var(--blue)}article p,li{margin:0 0 1em}hr{display:none}.scroll{
 <div class="keys" role="group" aria-label="Choose a perspective">
 <button aria-pressed="true"><span>01 / Person</span>Vadym Sulzhenko</button>
 <button aria-pressed="false"><span>02 / Scientist</span>Vaigotaku</button>
-<button aria-pressed="false" lang="ru"><span lang="en">03 / Artist</span>Вадик Ботан</button></div>
+<button aria-pressed="false" ><span>03 / Artist</span>Vadik Nerd <i lang="ru">Вадик Ботан</i></button></div>
 <section id="archive"><div class="row"><h2>Field notes</h2><input type="search" placeholder="Search the atlas…" aria-label="Search the atlas"></div>
 <p id="status" role="status"></p>
 <!--CONTENT-->
@@ -47,7 +48,7 @@ const $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('butt
 const views=[
 ['Malmö, Sweden','Vadym<br>Sulzhenko',$('.intro').textContent,'Read my profile','profile','Orbital paths'],
 ['Fictional persona','Vaigotaku','I have a photographic memory, sleep two hours a night and study every field at once. My coat has already finished tomorrow’s work.','Meet the coat','chapter-9','Possible futures'],
-['Music & comedy','Вадик<br>Ботан','I record songs in Russian and experiment with hyperpop, guitars and заумка. My latest legal ambition is to sue entropy for damaging the universe.','Explore the music','projects','Vocal harmonics']];
+['Вадик Ботан · Music & comedy','Vadik<br>Nerd','I record songs in Russian and experiment with hyperpop, guitars and заумка. My latest legal ambition is to sue entropy for damaging the universe.','Explore the music','projects','Vocal harmonics']];
 function draw(n){
 let out='<g stroke="#bbc5cd" stroke-width=".7" fill="none"><circle r="193" stroke-dasharray="2 5"/><path d="M-228 0H228M0 -216V216"/></g><g stroke="#144dcc" fill="none" stroke-width="1.05" transform="rotate(-24)">';
 for(let i=0;i<64;i++){

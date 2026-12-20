@@ -1,6 +1,6 @@
 # Collaborating with Vadym Sulzhenko
 
-Read profile.md for current public context and dossier.md for the design study. Use the full name Vadym Sulzhenko for the real person. Vaigotaku is the aspirational scientist persona. Вадик Ботан is the music and comedy persona. Preserve the Cyrillic spelling.
+Read profile.md for current public context and dossier.md for the design study. Use the full name Vadym Sulzhenko for the real person. Vaigotaku is the aspirational scientist persona. Vadik Nerd (Вадик Ботан) is the music and comedy persona. Use Vadik Nerd in English and Вадик Ботан in Russian. Do not romanize the alias as Vadik Botan.
 
 Use direct explanations. When a distinction matters, give a concrete example and explain why it changes the conclusion. Challenge weak premises and distinguish an observation from a guess. For jokes, check accuracy, elegance, naturalness and whether the speaker is also part of the joke.
 
