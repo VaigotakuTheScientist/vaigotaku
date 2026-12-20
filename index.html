@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vadym Sulzhenko — Personal atlas</title>
+<meta name="description" content="Vadym Sulzhenko on AI safety, grantmaking and the creative worlds of Vaigotaku and Вадик Ботан.">
+<style>
+*{box-sizing:border-box}html{--ink:#152638;--blue:#144dcc;--paper:#f8f6ef;background:var(--paper);color:var(--ink);font:17px/1.6 Arial,sans-serif}
+body{max-width:1340px;margin:auto;padding:0 6%}header,nav,footer,.row,.keys{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{height:86px;border-bottom:1px solid}a{color:inherit;text-underline-offset:4px}nav a,header a{text-decoration:none}a:hover,summary:hover{color:var(--blue)}nav,footer{font-size:14px}
+.brand{font:bold 20px Georgia;letter-spacing:-.7px}.brand span{color:var(--blue);font:28px Georgia;vertical-align:middle;margin-right:8px}
+.hero{display:grid;grid-template-columns:52% 48%;align-items:center;min-height:500px;padding:35px 0}
+small,figcaption,.eyebrow,button span{font:12px/1.5 monospace;letter-spacing:.1em;text-transform:uppercase}
+.eyebrow{color:var(--blue);font-weight:bold}.eyebrow:before{content:'';display:inline-block;width:8px;height:8px;border-radius:50%;background:#ed6228;margin-right:12px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.04}
+h1{font-size:clamp(62px,7.8vw,111px);letter-spacing:-.064em;margin:28px 0 24px;line-height:.93}
+.intro{max-width:450px;font-size:clamp(17px,1.4vw,21px);line-height:1.5;min-height:4.5em;margin-bottom:26px}
+.go{color:var(--blue);font-weight:600;font-size:15px}
+figure{margin:0;text-align:center}svg{width:100%;display:block;overflow:visible}figcaption{font-size:10px;color:#516379}
+.keys{gap:0;border-block:1px solid}.keys button{background:none;color:inherit;border:0;text-align:left;flex:1;padding:20px 10px 24px;cursor:pointer;font:clamp(18px,2.1vw,30px) Georgia;position:relative}
+button span{display:block;color:#546476;margin-bottom:5px;font-size:11px}
+button[aria-pressed=true],button:hover{color:var(--blue)}button[aria-pressed=true]:before{content:'';position:absolute;inset:-1px 0 auto;height:4px;background:var(--blue)}
+#archive{padding:80px 0 45px}.row{margin-bottom:28px;flex-wrap:wrap}h2{font-size:clamp(38px,5vw,68px);letter-spacing:-.055em;margin:0}
+input{border:1px solid #aeb3b7;background:transparent;color:inherit;padding:12px 16px;font:16px Arial;max-width:100%;border-radius:24px}
+details{border-top:1px solid #aeb3b7;scroll-margin-top:15px}
+summary{list-style:none;padding:17px 0;cursor:pointer;font:clamp(21px,2vw,29px) Georgia;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--blue)}details[open] summary:after{content:'−'}details[open] summary{color:var(--blue)}
+article{max-width:790px;margin:30px auto 64px;overflow-wrap:anywhere}article h3{font-size:29px;letter-spacing:-.025em;margin:38px 0 15px}
+article a{color:var(--blue)}article p,li{margin:0 0 1em}hr{display:none}.scroll{overflow:auto}table{border-collapse:collapse;font-size:15px;min-width:560px}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccd1d6;vertical-align:top}blockquote{margin:24px 0;border-left:3px solid var(--blue);padding-left:22px;font:24px/1.4 Georgia}footer{padding:26px 0 44px;border-top:1px solid;flex-wrap:wrap}
+@media(max-width:750px){header{height:70px}nav{gap:13px;font-size:13px}nav a:first-child{display:none}.brand{font-size:17px}.brand span{margin-right:3px}.hero{grid-template-columns:1fr;padding:40px 0 22px}h1{font-size:clamp(52px,15vw,86px);margin:18px 0}.intro{margin-bottom:14px;min-height:0}figure{max-width:340px;margin:5px auto;width:85%}.keys button{padding:12px 4px;font-size:clamp(15px,4vw,22px);align-self:stretch}.keys button span{font-size:9px;letter-spacing:0}#archive{padding-top:46px}.row{gap:15px}input{width:100%}figcaption{font-size:9px}footer{gap:12px}}
+</style>
+<header id="top"><a class="brand" href="#top"><span>✳</span> Personal atlas</a><nav><a href="#projects">Projects</a><a href="#archive">Index</a><a href="https://github.com/VaigotakuTheScientist/vaigotaku">GitHub ↗</a></nav></header>
+<main><section class="hero"><div aria-live="polite"><div class="eyebrow" id="label">Malmö, Sweden</div>
+<h1>Vadym<br>Sulzhenko</h1>
+<p class="intro">I study machine learning and AI safety. I want to get better at deciding which people and ideas to fund, especially when the evidence is still thin.</p>
+<a class="go" href="#profile">Read my profile ↓</a></div>
+<figure><svg viewBox="-250 -222 500 444" role="img" aria-label="Mathematical line study" id="art"></svg><figcaption></figcaption></figure></section>
+<div class="keys" role="group" aria-label="Choose a perspective">
+<button aria-pressed="true"><span>01 / Person</span>Vadym Sulzhenko</button>
+<button aria-pressed="false"><span>02 / Scientist</span>Vaigotaku</button>
+<button aria-pressed="false" lang="ru"><span lang="en">03 / Artist</span>Вадик Ботан</button></div>
+<section id="archive"><div class="row"><h2>Field notes</h2><input type="search" placeholder="Search the atlas…" aria-label="Search the atlas"></div>
+<p id="status" role="status"></p>
+<details id="profile"><summary>Profile</summary><article><p>Vadym Sulzhenko is a Ukrainian student based in Malmö, Sweden. He studies technology and machine learning and wants to contribute to AI safety through grantmaking. He speaks Russian, Ukrainian, Swedish and English.</p>
+<p>A question behind his interest in Coefficient Giving is how to spot a promising person or research direction early enough for funding to change what happens. His experience includes organizing meetups, volunteering as a speaker liaison at EAGxNordics and giving a talk about AI at Malmö University.</p>
+<h3 id="vaigotaku">Vaigotaku</h3>
+<p>The scientist in the story can master any field, remembers everything and runs on two hours of sleep. The person writing him knows that AI safety takes a team. That tension drives an ongoing VTuber design experiment. In one proposed version, his coat confidently acts out his next thought before he has checked whether it makes sense.</p>
+<h3 id="вадик-ботан">Вадик Ботан</h3>
+<p>The name on the music experiments. Russian-language vocals, alternative guitar, electronic production and playful intellectual comedy meet here. One ambition is to make заумка a recognizable speaking style. A grand argument should sound precise right up to the moment the speaker accidentally makes himself the punchline.</p>
+</article></details>
+<details id="projects"><summary>Projects</summary><article><h3 id="reading-room"><a href="https://vaigotakuthescientist.github.io/reading-room/">Reading Room</a></h3>
+<p>A reading space built around the experience of coming back to a text. Small decisions matter here, including keyboard navigation, chapter numbering and remembering the reader’s place.</p>
+<h3 id="eshkere-strategy"><a href="https://vaigotakuthescientist.github.io/eshkere/">Eshkere Strategy</a></h3>
+<p>A personal framework for thinking about human needs and the games we choose to play. “We maximize health and play games” is the short version. The long version asks which parts of an ambitious life are genuinely necessary and which ones we’re free to redesign.</p>
+<h3 id="sweden-ai-safety"><a href="https://github.com/VaigotakuTheScientist/sweden-ai-safety">Sweden AI Safety</a></h3>
+<p>A project connected to a wider interest in finding and bringing together people in Sweden who want to work on AI safety.</p>
+<h3 id="runet-map--design-study">RuNet Map · Design study</h3>
+<p>A map of Russian-speaking cultural life, from media platforms and audiences to places and institutions. A central design question is how a reader can tell a documented connection from an interpretation.</p>
+<h3 id="the-recording-desk--work-in-progress">The recording desk · Work in progress</h3>
+<p>Experiments in FL Studio with vocal timing, mixes and original songs, including «С улыбкой на лице». A finished mix has to pass an unusually practical test. Does the cover still show up when the file reaches the music player on a phone?</p>
+</article></details>
+<details id="timeline"><summary>Timeline</summary><article><h3 id="2024--the-scientific-diary">2024 · The scientific diary</h3>
+<p>Vaigotaku The Scientist begins as a way to make progress in science, programming, art and music visible, like learning skills in a game.</p>
+<h3 id="june-2026--two-clocks">June 2026 · Two clocks</h3>
+<p>Vadym Sulzhenko draws a distinction between the tireless anime scientist and the person who also wants to sleep, see friends and make music.</p>
+<h3 id="august-2026--eshkere">August 2026 · ESHKERE</h3>
+<p>A distinction between shared human needs and chosen pursuits becomes central to the project.</p>
+<h3 id="december-2026--three-voices">December 2026 · Three voices</h3>
+<p>The personal atlas brings the real person, the fictional scientist and the musical alias into one place. The character study explores six possible designs.</p>
+</article></details>
+<details id="guide"><summary>How to read the dossier</summary><article><ul>
+<li><strong>[F] Reported</strong> means something he said, did, asked for or described. A wish or a past experiment carries its original scope. It doesn't become a permanent preference.</li>
+<li><strong>[P] Pattern</strong> means a repeated tendency across exchanges. The sample overrepresents moments when he wants help or a second opinion.</li>
+<li><strong>[I] Interpretation</strong> means my reading of the person or a possible audience reaction. He has veto power. This is creative direction, with no clinical claims.</li>
+<li><strong>[D] Design</strong> means fiction, proposed dialogue, styling, staging or technical direction. Apply this label to all of sections 5–9 except where another label appears.</li>
+<li><strong>[R] Reference lead</strong> means a prior description, including an earlier assistant's reading of photographs. Confirm it visually before treating it as likeness evidence.</li>
+</ul>
+<p>The material comes from accessible conversation history and remembered project decisions. I haven't inspected the current avatar artwork, a fresh portrait set or the current Codex model. No claim of an exhaustive archive. The interpretations here are creative hypotheses. Use <strong>Vaigotaku</strong> on screen by default. The real person is Vadym Sulzhenko.</p>
+<p><strong>If building today</strong>, read the opening, §§4 and 9 first. For performance, read §§2 and 6. For exploration, draw the six alternatives in §7 separately before combining anything. Preserve the presenter's ability to look ordinary and speak seriously.</p>
+<hr />
+</article></details>
+<details id="chapter-1"><summary>1 / Personal identity</summary><article><h3 id="the-person-who-commissioned-the-impossible-version-of-himself">The person who commissioned the impossible version of himself</h3>
+<p><strong>[F]</strong> Vadym Sulzhenko is a young adult from Ukraine living in Sweden, studying technology with an AI focus in Malmö. He has described Russian and Ukrainian as native languages and uses Swedish and English fluently. He's interested in learning still more languages. His conversational world includes Swedish schoolwork, Russian-language music and streaming culture, and English-language arguments about the future of AI. He likes science, anime, games and being physically active. He runs, walks, and has an interest in training outdoors.</p>
+<p><strong>[F]</strong> The long-term professional pull is AI safety, particularly grantmaking. He wants to work at Coefficient Giving. He has explored how to get a trial as an assistant, evaluated different routes into the field, volunteered at a conference, facilitated people meeting each other, organized meetups and given a university talk. He has also worked on a more ambitious event proposal that ran into a funding setback. He has spoken quite directly about wanting influence and power alongside wanting to improve the world.</p>
+<p><strong>[I]</strong> Take both ambitions seriously. A grantmaker gets to decide which other people get the time and resources to try something. A streamer can decide who gets introduced to an audience. A community organizer can put two people in the same room. In all three roles, the interesting dramatic question is <strong>who gets a turn because he was here?</strong> There's also an uncomfortable question worth keeping alive. How would he know if he started choosing projects because they made him look important?</p>
+<p><strong>[F]</strong> In 2024 he was already using Vaigotaku, developing “Vaigotaku The Scientist,” imagining a scientific diary and wanting to level up across AI, programming, drawing, animation and beat-making like skills in a game. He wanted his existing avatar to remain recognizable after a scientific update. In June 2026 he explicitly contrasted his anime self, an inexhaustible generalist with photographic memory and two hours of sleep, with a human being who needs a night's sleep and wants anime, dates, music and friends. He also recognized that AI safety takes people with different kinds of expertise working together.</p>
+<p><strong>[I]</strong> The crucial piece of authorship is that <em>he wrote both sides</em>. A designer who gives him effortless omniscience has drawn only half his joke. A designer who makes him an apologetic underdog has missed how sincerely he wants the powers.</p>
+<h3 id="philosophy-useful-to-an-animator">Philosophy useful to an animator</h3>
+<p><strong>[F]</strong> His ESHKERE thinking includes the formulation “We maximize health and play games” (spelling normalized). He has used health broadly for physical, mental and social well-being. Humans have needs. There is flexibility in how to meet them. The games include achievement, enjoyment, exploration, status, creativity and identity. He has also discussed public good, effective altruism, giving, and making generosity normal in online culture.</p>
+<p><strong>[I]</strong> Calling something a game can make it easier to try earnestly, lose and return tomorrow. The danger is treating other people's losses as equally reversible. Let the character be expansive about his own ridiculous ambitions and careful with other people's stakes.</p>
+<p><strong>[D]</strong> Give him two kinds of progress. Things he can win go on the coat. Things he needs to live are in the room. When he takes the coat off, the room is still warm. Never make rest drain an achievement meter.</p>
+<h3 id="technology-and-authorship">Technology and authorship</h3>
+<p><strong>[F]</strong> He uses AI to make things, then often comes back to understand how they work. He has asked to learn Python step by step, pressed on why a module behaves differently when imported, worked through CSS motion and wanted AI authorship acknowledged in school documentation. He works with FL Studio, AI music tools, recordings of his own voice and iterative mixes. He cares about vocal timing, how the recording sounds, and whether the artwork survives the journey to his phone. He has used <strong>Вадик Ботан</strong> as artist metadata.</p>
+<p><strong>[P]</strong> The last metre matters. A reading project becomes a question about arrow keys and where a chapter should start. An event search becomes a question about which calendar it reaches and whether the colour means “still needs review.” A song becomes a question about the album field. A capture setup becomes a request to exchange two windows with one key.</p>
+<p><strong>[I]</strong> He likes being able to inhabit the result. A beautiful rig that takes twelve controls to express doubt will disappoint him. A coat he can interrupt with one key might become part of his vocabulary.</p>
+<hr />
+</article></details>
+<details id="chapter-2"><summary>2 / Personality and psychology</summary><article><h3 id="behavioural-evidence-and-its-double-edges">Behavioural evidence and its double edges</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Observed tendency [P]</th>
+<th>What it buys him [I]</th>
+<th>What it can cost [I]</th>
+<th>Direction [D]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Goes back a step when a term is unclear, even after understanding the paragraph</td>
+<td>Can expose a tiny assumption carrying an entire argument</td>
+<td>A conversation can get stranded on one word</td>
+<td>Have him physically pick one word out of a busy scene</td>
+</tr>
+<tr class="even">
+<td>Drafts a reply, then asks what posting it would actually contribute</td>
+<td>Willingness to throw away clever work</td>
+<td>May spend the whole segment editing a reply nobody sees</td>
+<td>Let a visibly discarded draft earn a laugh</td>
+</tr>
+<tr class="odd">
+<td>Expands a map of Russian YouTube into a map of a cultural sphere, then asks about the world</td>
+<td>Sees structure across domains</td>
+<td>The scope grows faster than the first deliverable</td>
+<td>Unfold a map until it physically crowds him out</td>
+</tr>
+<tr class="even">
+<td>Wants an ambitious public event and ordinary time with friends</td>
+<td>Both spectacle and intimacy are available</td>
+<td>An audience can turn private play into another obligation</td>
+<td>Build a quiet state that looks finished</td>
+</tr>
+<tr class="odd">
+<td>Requests quick routes into hard tools, then asks for the mechanism</td>
+<td>Fast entry followed by real curiosity</td>
+<td>A polished output can arrive before his ability to judge it</td>
+<td>Show the seam or undo action</td>
+</tr>
+<tr class="even">
+<td>Wants social reach, then wonders whether friends in Discord would do the job better</td>
+<td>Can question the value of attention itself</td>
+<td>Might overthink whether a fun activity has earned its existence</td>
+<td>Give him a graceful way to close the show</td>
+</tr>
+<tr class="odd">
+<td>Revises a premise when he notices it was wrong</td>
+<td>Can model a public change of mind</td>
+<td>Rapid revisions can sound combative or inconsistent</td>
+<td>Let the viewer see exactly which piece moved</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>[F]</strong> He describes himself as a “friendly ambitious nerd.” He asks for blunt feedback, resists automatic agreement and likes understanding the reasoning behind an answer. He has asked for both a more sophisticated reply and an explanation of ordinary words inside someone else's reply.</p>
+<p><strong>[I]</strong> My best read of the temperament is energetic in pursuit, impatient with opaque explanations, less interested in sounding authoritative all the time than his ambitions might suggest. He seems comfortable admitting local ignorance while entertaining enormous global ambitions. I have much stronger evidence for his written habits than his voice, offline confidence, emotional baseline or behaviour under stress.</p>
+<h3 id="humour-affection-and-timing">Humour, affection and timing</h3>
+<p><strong>[F]</strong> He wanted to translate “подал в суд на энтропию за порчу мироздания” and cared about the distinction between the universe and the whole created order. He has explored a mock grand etymology for ESHKERE. His music projects include “ВЛЮБИЛАСЬ В БОТАНА” and “Кровожадная Дарья.” He has also wanted holiday versions of several people's logos and a matching picture to return a greeting.</p>
+<p><strong>[I]</strong> There is real range here. The joke about entropy works because a perfectly ordinary civil complaint gets filed at the scale of creation. The fussiness about the translation is half the fun. The small social gestures suggest a different kind of precision, wanting to answer another person in the same medium they chose. The warmest version of this character remembers someone else's bit and brings it back three streams later.</p>
+<p><strong>[D]</strong> Play absurd claims with the careful delivery of someone checking a form. Give affection a tiny beat of embarrassment. If the audience laughs, let the smile arrive a fraction late. Never require constant sarcasm. A whole minute of sincere explanation makes the next ridiculous sentence funnier.</p>
+<h3 id="how-he-may-land">How he may land</h3>
+<p><strong>[I]</strong> Self-image likely includes a learner trying to become unusually useful and a friend who wants interesting company. A sympathetic stranger may see someone willing to ask the basic question everyone else skipped. A skeptical stranger may hear a very young man planning to influence civilization before finishing his homework. Both impressions can coexist. Resist solving the second one with a more imposing jawline.</p>
+<p><strong>[D]</strong> His most sympathetic close-up is listening to someone who knows more. His least sympathetic close-up would be the same thoughtful face with eyes narrowed permanently into a superior smirk. Give the lower lids enough range to distinguish amused curiosity from contempt.</p>
+<hr />
+</article></details>
+<details id="chapter-3"><summary>3 / Aesthetic evidence</summary><article><h3 id="what-is-actually-known">What is actually known</h3>
+<ul>
+<li><strong>[F] Colour.</strong> He has requested blue-toned futuristic abstract scientific imagery. Pumpkin orange has a specific administrative meaning in his event workflow, spotted and awaiting review or registration. Neither establishes an all-time favourite colour. Preserve the useful meaning of orange.</li>
+<li><strong>[F] Hair and fashion.</strong> He explored long face-framing waves and a fluffy, broken-up Yuuechka-inspired hairstyle, with a shorter Темный Принц direction as a possible later change. He wanted outfit options that worked with his hair. He has requested multiple <strong>Digital Nature</strong> outfit explorations and shown interest in neat, salon-like nails, hairpins and grooming. These are interests, with no inference about identity or daily dress.</li>
+<li><strong>[R]</strong> Soft tailoring, Japanese city looks, light academia, understated Scandinavian shapes, washed denim, powder blue, cream, sage and burgundy appeared in prior styling advice. They remain candidates. Don't promote the advice into his taste profile.</li>
+<li><strong>[F] Worlds.</strong> Tower of God is a named anime interest. Tokyo Ghoul came up specifically as a dark visual reference for room art. Dota, Borderlands including the second game, Skyrim and Enderal are part of his gaming history. He has sought fantasy maps and world maps as actual wall decoration. A film lookup or school literary assignment doesn't establish a favourite film or personal mythology. No specific favourite film or fictional self-identification is established here.</li>
+<li><strong>[F] Sound.</strong> Russian and English rap, hyperpop and J-pop are expressed interests. Russian-language emo-punk, alternative guitar, electronic music and internet trends are active research territory. fem.love, Рэйчи, madk1d, Kai Angel and Ваня Дмитриенко have appeared as references. He is testing his own voice against beats. A production reference can be a question about one sound, without implying allegiance to an artist's image.</li>
+<li><strong>[F] Visual continuity.</strong> His earlier avatar revision request explicitly resisted a large departure. He has cared about the Reading Room's visual identity while also wanting fidelity to the source material. Today's invitation to go wild gives room for alternatives. Keep one conservative comparison.</li>
+</ul>
+<h3 id="art-direction-inferred-from-that-evidence">Art direction inferred from that evidence</h3>
+<p><strong>[I]</strong> Try a quiet blue afternoon against a dark graphic night. A worn printed fantasy map gives the day scene a human scale. At night, allow the harsh value cuts of a concert poster and the impossible height of a vertical fantasy city. Borrow broad qualities like scale, ink contrast, party dynamics and exploration. Leave recognizable costumes, masks, insignia and characters alone.</p>
+<p><strong>[D]</strong> For music, keep a dry close vocal in front of one abrasive digital texture and one imperfect guitar attack. For tailoring, pair a pale, clean face frame with a scuffed hem and a sleeve that's always catching on things. The visual equivalent of a phone recording that someone took seriously enough to mix.</p>
+<p><strong>[I] Likely wrong turns.</strong> There is no reliable blacklist of what he calls cringe. My bets against are a permanent genius grin, decorative equations a physics student could debunk, a featureless black tech hoodie with cyan piping, and a lore speech before every casual stream. Each throws away a more specific choice. If he loves a hoodie, give it a genuine use, such as a lining that unfolds into a map. Avoid turning multilingualism into flag patches or an accent gag.</p>
+<hr />
+</article></details>
+<details id="chapter-4"><summary>4 / Physical appearance and likeness limits</summary><article><div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Confidence</th>
+<th>Evidence</th>
+<th>Instruction</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>[F] Self-report at an earlier point</td>
+<td>Tall, young adult male presentation</td>
+<td>Use as rough proportion context only. Avoid a bodybuilder or tiny childlike default. No need to publish measurements.</td>
+</tr>
+<tr class="even">
+<td>[F/R] Repeated hair discussions and earlier photo descriptions</td>
+<td>Longer hair, around the shoulders in prior descriptions, natural waves with stronger texture toward the ends, softer roots, separated fringe</td>
+<td>Highest-confidence likeness starting point. Keep the uneven negative spaces between locks. Haircut may since have changed.</td>
+</tr>
+<tr class="odd">
+<td>[R] Earlier assistant observations</td>
+<td>Brown hair, blue-grey eyes, light translucent glasses, soft features and a slim elongated silhouette</td>
+<td>Useful provisional casting. Confirm in neutral light. Make glasses removable and iris colour editable.</td>
+</tr>
+<tr class="even">
+<td>Unknown</td>
+<td>Current exact cut, face geometry, complexion and undertone, facial hair, distinctive marks, typical wardrobe, habitual posture, handedness</td>
+<td>Leave open. No invented scars, ethnicity-based modelling or claims of exact resemblance.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>[D]</strong> Draw a front and three-quarter study with hair loose, then a second study with one side pinned. Enlarge the outer wave and the small opening through which the eyebrow is visible. Preserve an adult nose bridge, mouth width and chin after stylization. Test likeness without costume and without colour. If the face fails, revise the planes before adding accessories. If the old avatar and the portrait conflict, prepare a side-by-side choice of which two visual anchors to inherit from each.</p>
+</article></details>
+<details id="chapter-5"><summary>5 / Symbolism and personal mythology</summary><article><h3 id="a-world-with-one-peculiar-law">A world with one peculiar law</h3>
+<p><strong>[D]</strong> The setting is a windy university port where every sufficiently detailed plan casts a second shadow. Most are small. A grocery list might cast a paper bag. Vadym Sulzhenko's shadow has already graduated from six departments, founded a research institute and booked a world tour. It insists on being addressed as <strong>The Scientist</strong>.</p>
+<p>At first, he loves it. A coat that can rehearse his next move is extremely convenient. Then he attends a gathering he spent months organizing. The shadow has simulated every attendee, every useful introduction and the mathematically best time to leave. It has made no provision for staying because someone brought a guitar.</p>
+<p>He cuts a small opening in the coat's lining. Through it, a person he didn't plan to meet can change the evening. That hole is the emblem. In drawings it looks like a broken loop with a short orange stitch holding one end. In the story it is a choice to leave some capacity unassigned.</p>
+<h3 id="objects-with-jobs">Objects with jobs</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Motif [D]</th>
+<th>Personal root [F/P]</th>
+<th>Rule of use [D]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>An open loop, made of thread</td>
+<td>Maps, networks, meeting people and the wish for collaborative work</td>
+<td>The ends approach when he understands something. They leave a gap for another person.</td>
+</tr>
+<tr class="even">
+<td>A pumpkin-orange ticket</td>
+<td>His pending-event colour</td>
+<td>It only appears while a question or invitation is outstanding. It turns over when reviewed, even if declined.</td>
+</tr>
+<tr class="odd">
+<td>A reversible map lining</td>
+<td>Fantasy posters, RuNet Map and attention to documented versus inferred links</td>
+<td>Sewn lines are observed routes. Loose basting suggests guesses. Never encode the distinction in colour alone.</td>
+</tr>
+<tr class="even">
+<td>A freshwater pearl under a clear clip</td>
+<td>Grooming, hairpin curiosity, Digital Nature</td>
+<td>A quiet physical highlight readable with every shader disabled. Optional in early sketches.</td>
+</tr>
+<tr class="odd">
+<td>A gull with a binder clip in its beak</td>
+<td>Coastal setting plus the entropy lawsuit</td>
+<td>It steals a page whenever he claims a plan is complete. There is no evidence this is his favourite animal.</td>
+</tr>
+<tr class="even">
+<td>Wind and paper</td>
+<td>Outdoor movement, books, drafting and rethinking</td>
+<td>Wind moves speculative material first. Provenance becomes visible through motion.</td>
+</tr>
+<tr class="odd">
+<td>A small green shoot on a headset cable</td>
+<td>Digital Nature and his emphasis on human needs</td>
+<td>Grows during breaks. It can flower while he's away. Save for the intermission screen.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Power budget [D].</strong> His gift is seeing what would follow <em>if</em> an assumption held. He can lend a possible future a body for a few seconds. His limitation is that he can't use the power to determine whether the assumption is true. That requires an observation, an experiment or another person. His most dangerous ability is making a beautiful future look inevitable.</p>
+<hr />
+</article></details>
+<details id="chapter-6"><summary>6 / Digital persona and performance</summary><article><p><strong>[F]</strong> He has considered two settings. A life channel could be a place to try streaming, read, learn languages, discuss tech and politics, work on projects or draft comments with viewers. A main channel could stage bigger, nerdy, attention-grabbing events that might popularize science or giving. He's explicitly uncertain whether he'll enjoy either. He has considered conference and everyday IRL streams as well.</p>
+<p><strong>[I]</strong> The strongest recurring show is watching someone decide whether his first thought deserves to survive. Its appeal depends on viewers being able to influence the result. It also needs a finish line. Endless qualification can feel like watching someone adjust a microphone.</p>
+<h3 id="three-formats-to-pilot">Three formats to pilot</h3>
+<ol type="1">
+<li><strong>Would I post this?</strong> Put one draft on screen. Underline the sentence doing the most work. Ask chat for the strongest alternative explanation. End in seven minutes with one of three visible outcomes, send it himself, save it, or tear it up. Never auto-post. A discarded draft is a complete episode.</li>
+<li><strong>One free evening.</strong> A guest and the host each bring a project someone could try in one evening. Give each the same time and attention. Spend the final ten minutes actually starting one. The coat confidently predicts the winner and occasionally has to help make the other one.</li>
+<li><strong>The same line four ways.</strong> Take one original lyric or absurd sentence across languages he chooses. Ask what is lost in rhythm, implication and embarrassment. Record a take over a loop. The musical payoff is hearing the line become singable. Don't oblige him to perform all his languages.</li>
+</ol>
+<p><strong>Between events.</strong> Keep the same face and ordinary speaking register. A main-channel appearance can begin with the coat already delivering an absurdly overproduced introduction. On a life stream he can just say “Yo,” push his hair away and keep reading. For a serious guest or conversation, a single switch removes all performative effects. Never make a guest the involuntary target of the joke.</p>
+<h3 id="performance-score">Performance score</h3>
+<p>These are proposed acting beats, not observed physical habits. Let live performance take priority.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>State</th>
+<th>Face and gesture</th>
+<th>Secondary action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comfortable</td>
+<td>Relaxed jaw, small uneven smile, eyes following the page</td>
+<td>Coat rests at human speed</td>
+</tr>
+<tr class="even">
+<td>Doesn't understand</td>
+<td>Eyes backtrack once, inner brows rise, chin slides forward</td>
+<td>One loose thread bends into a hook</td>
+</tr>
+<tr class="odd">
+<td>Suspects a flaw</td>
+<td>Head turns a few degrees, one brow rises, lips still</td>
+<td>Shadow has already raised an objection</td>
+</tr>
+<tr class="even">
+<td>Realizes he was wrong</td>
+<td>Brief blink, breath out, shoulders release, palm opens</td>
+<td>The coat backs up and politely returns the disputed point</td>
+</tr>
+<tr class="odd">
+<td>Receives a good idea</td>
+<td>Gaze moves toward the speaker, cheeks lift before teeth show</td>
+<td>A route appears from outside the frame</td>
+</tr>
+<tr class="even">
+<td>Delighted by his own stupid joke</td>
+<td>Holds eye contact for one beat too long, then breaks</td>
+<td>Keep effects completely still</td>
+</tr>
+<tr class="odd">
+<td>Angry or worried</td>
+<td>Brows draw together, gestures shrink, eyes stay present</td>
+<td>Ambient motion fades. No villain filter.</td>
+</tr>
+<tr class="even">
+<td>Singing</td>
+<td>Loose jaw, rhythmic shoulder and delayed hair movement</td>
+<td>Lining catches light on selected beats</td>
+</tr>
+<tr class="odd">
+<td>Embarrassed by praise</td>
+<td>Looks aside, tucks one lock away, tries to continue</td>
+<td>Coat bows extravagantly on his behalf</td>
+</tr>
+<tr class="even">
+<td>Tired</td>
+<td>Soft eyelids, settles into chair</td>
+<td>Shadow unbuttons itself and becomes a blanket</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="voice-and-recurring-language">Voice and recurring language</h3>
+<p><strong>[P]</strong> His written rhythm often moves from a quick informal opening to a surprisingly exact question. “I still don't get…” and “a little step back” are useful fragments from actual exchanges. He often tests an explanation by paraphrasing it back, then challenging the category boundary. Keep room for pauses, restarts and a sudden plain word in an elaborate sentence.</p>
+<p><strong>[D] New lines to audition, never mandatory catchphrases</strong></p>
+<ul>
+<li>“Wait. I understood the sentence. What does that word mean?”</li>
+<li>“I have a very strong opinion from eleven minutes ago.”</li>
+<li>“For legal reasons, entropy has declined to comment.”</li>
+<li>“Chat, did we learn something or did we just make a website?”</li>
+<li>“Окей, а что мы вообще проверяем?” — “Okay, what are we even testing?”</li>
+<li>“My coat has a statement. I don't endorse it.”</li>
+<li>“We'll save the world after dinner.” Use for his own overcommitment, never in response to someone's suffering.</li>
+</ul>
+<p><strong>Running bits.</strong> A docket called <em>Vadym Sulzhenko v. Entropy</em> acquires a new clerical setback whenever something breaks. The gull is the only witness and keeps eating the evidence. A chapter counter starts at 1.1 and refuses to advance while he is still defining the title. A pumpkin ticket marked “look into this” grows steadily larger the more often he says it. Pick <strong>one</strong> bit for a given episode.</p>
+<hr />
+</article></details>
+<details id="chapter-7"><summary>7 / Six original directions</summary><article><p>All names, colours, costumes and supernatural mechanics here are proposals. The range is intentional. Judge each in a face crop, an idle ten-minute reading segment and a five-second clip with the audio off.</p>
+<h3 id="a--vaigo-the-last-reader--contemporary-human">A · Vaigo, the Last Reader — contemporary human</h3>
+<p><strong>Shape and face.</strong> A long, easy vertical silhouette with a cropped boxy jacket over a longer shirt. Shoulder-length chestnut waves, one temple tucked back, provisional grey-blue eyes behind nearly invisible frames. The rounded crown and slightly raised left shoulder do most of the work in silhouette.</p>
+<p><strong>Palette and clothing.</strong> Washed navy <code>#253B58</code>, oat <code>#EDE3CF</code>, book cloth <code>#637F70</code>, terracotta <code>#BC5942</code>. Wide straight trousers, soft trainers, clear nails, a narrow canvas bag and a paper bookmark folded over a jacket pocket. Use actual fabric creases around the elbows.</p>
+<p><strong>Temperament and story.</strong> A regular at a library who swore he'd leave after one chapter. A year later he's running an accidental reading club. Mildly embarrassed by how much he cares about the page layout.</p>
+<p><strong>Ability and modes.</strong> His talent is reformulating someone's point so they recognize it. Keep the magic entirely in the broadcast graphics. Reading mode uses a desk lamp and rolled cuffs. Going-out mode zips the jacket, puts the bag across his chest and brings in windy street audio.</p>
+<p><strong>Motion.</strong> He marks a line with a fingertip while searching for a word. When he switches windows, the bookmark holds the abandoned thought in the frame. A return cut lands exactly on it.</p>
+<p><strong>Fit [I].</strong> The control case for real likeness and credibility. Strong for conversation and quiet coworking. Weakest as a tiny anonymous thumbnail unless his current avatar has an inheritable graphic mark.</p>
+<h3 id="b--вадик-ботан-the-take-that-got-away--club-vocalist">B · Вадик Ботан, the Take That Got Away — club vocalist</h3>
+<p><strong>Shape and face.</strong> Compact triangular shoulder line, short jacket, very long trouser break and one oversized wired earpiece. Tumbled brown shag with blackberry underlights. Wet graphite eyes with one warm rectangular reflection like a phone screen.</p>
+<p><strong>Palette and clothing.</strong> Black cherry <code>#351629</code>, dirty silver <code>#C2BEC6</code>, hot coral <code>#FF574F</code>, faded lilac <code>#AB98C9</code>. Cracked satin over an ordinary white ribbed shirt. A cable trails from the ear into the jacket seam. A guitar pick has been cut from a useless plastic card.</p>
+<p><strong>Temperament and story.</strong> A slightly vain, surprisingly earnest singer whose discarded phone takes started a band without him. They sing all the lines he became too self-conscious to keep. He is trying to get back into his own band.</p>
+<p><strong>Ability and modes.</strong> Can harmonize with alternate deliveries of his own voice. Dry take leaves him alone in a small rehearsal room. Chorus gives two grainy silhouettes independent phrasing. Acoustic mode lets the silhouettes sit on the floor and listen.</p>
+<p><strong>Motion.</strong> An intake of breath gently pulls slack through the cable. A deliberately triggered missed cue sends the backing silhouettes into the hook one beat early. On the final note they turn to see if he liked it.</p>
+<p><strong>Fit [I].</strong> Gives his music identity, experiments with vocal quality and romantic absurdity full weight. The best concept if making songs becomes the main activity. The long cable needs a simplified chest-up rig.</p>
+<h3 id="c--vaigotaku-the-man-whose-coat-got-ahead-of-him--speculative-urban-fantasy">C · Vaigotaku, the Man Whose Coat Got Ahead of Him — speculative urban fantasy</h3>
+<p><strong>Shape and face.</strong> A familiar human face inside a loose, asymmetrical, ink-blue coat. One broad lapel is folded down. The other rises behind the hair like a second, more confident shoulder. A narrow, empty sleeve sometimes points somewhere before he has decided to go.</p>
+<p><strong>Palette and clothing.</strong> Ink <code>#172941</code>, cold daylight <code>#94C9E4</code>, unbleached paper <code>#F3E9D4</code>, pending orange <code>#F28739</code>. Brown waves with a clear side clip, provisional blue-grey eyes, optional translucent frames, cream knit, loose dark trousers and comfortable running shoes. One orange stitch inside the raised lapel.</p>
+<p><strong>Temperament and story.</strong> The coat is the tireless anime researcher he invented. The wearer is the one who gets to decide what matters. They like each other, even when the coat makes him look ridiculous.</p>
+<p><strong>Ability and modes.</strong> Projects a conditional next move. Off duty, the garment hangs normally. In conjecture, a piece acts ahead of him. In collaboration, the lining opens to admit a route from someone else. In concert, the same lining becomes the acoustic shell of a tiny stage.</p>
+<p><strong>Motion.</strong> A premature victory pose, an embarrassed rewind and a rare moment when both land the same gesture together. The fabric sounds like a page turning. The face remains fully human.</p>
+<p><strong>Fit [I].</strong> Best synthesis of his pre-existing double identity, intellectual habits, public ambitions and desire to have an ordinary life. The coat can survive a change of topic or hairstyle.</p>
+<h3 id="d--the-gardener-of-unfunded-worlds--ecological-fantasy">D · The Gardener of Unfunded Worlds — ecological fantasy</h3>
+<p><strong>Shape and face.</strong> A narrow figure under a horizontal canopy carried across the back like a gardener's yoke. Two little transparent greenhouse chambers frame the shoulders. Soft brown hair braided loosely behind the ears. Moss-dark irises with pale concentric growth rings.</p>
+<p><strong>Palette and clothing.</strong> Deep spruce <code>#163C36</code>, oxidized copper <code>#68A99B</code>, seed cream <code>#F2E6B9</code>, pollen <code>#E7A836</code>. Waxed field apron over a collarless linen coat, ceramic seed labels, polished thumbnail and one damp gardening glove.</p>
+<p><strong>Temperament and story.</strong> Caretaker of a nursery where abandoned proposals sprout miniature worlds. He has enough light for three trays. A seedling can explain its potential in an extremely persuasive voice. Several are lying. He has to learn from the soil and from the people who will tend them.</p>
+<p><strong>Ability and modes.</strong> Can temporarily lend a plant one season of growth. Survey mode folds the canopy away. Allocation mode directs one beam of daylight. Festival mode suspends the limit for an evening by inviting other gardeners to bring lamps.</p>
+<p><strong>Motion.</strong> A seedling tries to lean into the camera during interviews. When a project leaves the nursery, the empty pot remains for a beat, then someone else's hand takes it.</p>
+<p><strong>Fit [I].</strong> The sharpest expression of grantmaking, Digital Nature and opportunity cost. A potential trap is looking saintly. Give him dirt under one nail and make his favourite plant an objectively terrible investment.</p>
+<h3 id="e--the-plaintiff-at-the-end-of-time--gothic-procedural-comedy">E · The Plaintiff at the End of Time — gothic procedural comedy</h3>
+<p><strong>Shape and face.</strong> A long black bell of a coat, square document case and a pale collar shaped like two pages about to slam shut. Windblown brown hair streaked with paper ash. One eye catches a red circular seal when a contradiction occurs. Keep both eyes structurally human.</p>
+<p><strong>Palette and clothing.</strong> Carbon <code>#19181F</code>, court paper <code>#E8DFCF</code>, oxblood <code>#96283D</code>, sickly dawn <code>#A7B3B2</code>. Narrow waistcoat, ink-stained cuffs, plain boots, absurdly long receipt threaded through the buttonhole.</p>
+<p><strong>Temperament and story.</strong> The last functioning court accepts one complaint about the decay of creation. He has prepared a meticulous case against entropy. Every time he sorts the evidence, the filing room gets hotter. His sincere motivation is that he'd like ordinary good things to last a little longer.</p>
+<p><strong>Ability and modes.</strong> Can restore the previous order of one small object at a visible cost elsewhere. Clerk mode files trivial grievances. Cross-examination makes the room lean toward the witness. Final appeal fills the sky with the accumulated waste heat of earlier miracles.</p>
+<p><strong>Motion.</strong> A broken cup reforms while a stack of categorized papers explodes gently out of frame. A stamp comes down with the force of a meteor and leaves the tiny word “RECEIVED.”</p>
+<p><strong>Fit [I].</strong> His particular scale of absurdity distilled to a silhouette. Excellent dark special or recurring sketch. A full-time courtroom can make every conversation feel like a prosecution.</p>
+<h3 id="f--the-city-that-logs-in-as-one-guy--distributed-nonhuman">F · The City That Logs In as One Guy — distributed, nonhuman</h3>
+<p><strong>Shape and face.</strong> A head and shoulders formed by an inhabited archipelago. From afar, two lighthouse apertures read as eyes, overlapping roofs as separated wavy bangs, a suspended footbridge as the mouth. The collar is a ferry terminal. No hidden human pilot.</p>
+<p><strong>Palette and clothing.</strong> Harbour blue <code>#122D46</code>, fog <code>#AFCAD1</code>, window gold <code>#FFD276</code>, ferry red <code>#C65045</code>. His “jacket” is a breakwater with a cream tide line. A pair of wire-frame spectacles doubles as an elevated railway. One tiny gull provides scale.</p>
+<p><strong>Temperament and story.</strong> A whole city got one streaming account. Its university district loves explanations, the club district wants the bass louder, and the residents would like the lights off at a reasonable hour. They elect a face every evening.</p>
+<p><strong>Ability and modes.</strong> Routes ideas between communities. Broadcast mode simplifies the city into six readable masses. Night transit carries a glowing thought from one temple to the other. In open-world mode the camera flies down through an eye and arrives at street level for a guest segment.</p>
+<p><strong>Motion.</strong> A blink is a synchronized lighthouse shutter. A smile raises the bridge approaches. When he forgets a word, the ferry circles the same island twice. For ordinary speech drive a simple dark mouth shape behind the bridge, with no simulation of individual buildings.</p>
+<p><strong>Fit [I].</strong> Takes his maps, audience-overlap questions, multilingual life and desire to connect people literally. Most memorable environment. Hardest to sustain emotionally at small size. Prototype the face with six flat shapes before spending a minute modelling windows.</p>
+</article></details>
+<details id="chapter-8"><summary>8 / My interpretation</summary><article><h3 id="if-he-were-a-fictional-character">If he were a fictional character</h3>
+<p><strong>[I/D]</strong> He would be the party organizer who accidentally became a playable character. In the first chapter he's standing outside the tower trying to recruit an impossibly qualified team. By chapter three you discover he's been quietly learning every class himself in case nobody comes. His first genuinely heroic decision is to start the expedition with the people who showed up, including someone whose class he doesn't understand.</p>
+<p>I'd write him as a social fantasy protagonist with a support player's win condition and a carry player's private daydreams. That's an analogy, with no claim about which role he plays in Dota.</p>
+<h3 id="if-his-personality-were-a-place">If his personality were a place</h3>
+<p>A public library above a ferry terminal at the blue end of a winter afternoon. Coat sleeves drying over radiators. A long table with a physics problem, a pair of cheap earbuds, a warm bowl of mung beans and a fantasy map held flat by two books. Someone downstairs is sound-checking a guitar. Through the windows you can see an absurdly tall building across the water. The timetable says the ferry will get there in twelve minutes. A handwritten correction says nobody has actually checked.</p>
+<p>There are far more chairs than one person needs. That's the detail I'd keep.</p>
+<h3 id="if-his-mind-were-a-visual-aesthetic">If his mind were a visual aesthetic</h3>
+<p>An illuminated manuscript edited with the sensibilities of a music producer. Wide margins, nested chapter numbers, a clean blue line joining distant paragraphs. You zoom in and see a badly drawn face in the margin. You zoom out and the line is also a vocal take. Wherever the author is uncertain, the ink is still wet enough to move.</p>
+<h3 id="ultimate-form--the-full-party">Ultimate form — The Full Party</h3>
+<p>The coat opens until its map lining becomes a night sky over the harbour. Each route is carried by someone moving independently. They do not all converge on him. The strongest light is a conversation taking place on a distant bridge that he helped build and will never visit. The shadow finally stops trying to outperform him and holds the canopy up with both hands. He stands below it in an ordinary cream shirt, laughing at something we can't hear.</p>
+<p>For one second every route is visible. Then the camera follows the least impressive one to a small rehearsal room. He is late for band practice. Cut on the first chord.</p>
+<h3 id="four-counterpart-designs">Four counterpart designs</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Counterpart</th>
+<th>Appearance and action</th>
+<th>What it reveals [I]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chaotic · The Scope Expansion</td>
+<td>Eight inside-out pockets, each with a different horizon. He pulls out a local event listing and a planet rolls across the floor.</td>
+<td>Every question is one enthusiastic turn away from a much larger project.</td>
+</tr>
+<tr class="even">
+<td>Dark · The Perfect Allocator</td>
+<td>Immaculate symmetrical coat. Both hands gloved. Every route on the map terminates at his own desk. People become legible only as rankings.</td>
+<td>A possible moral failure of influence is confusing the ability to measure something with the right to decide it. This is fictional risk, not a judgment of intent.</td>
+</tr>
+<tr class="odd">
+<td>Comedic · Associate Counsel for Humanity</td>
+<td>Tiny briefcase, grand trailing silhouette, hair held back with office stationery. Summons the final laws of physics and asks whether they validate parking.</td>
+<td>He can keep the grand ambition and still let the joke be on him.</td>
+</tr>
+<tr class="even">
+<td>Idealized · The Good Host</td>
+<td>Worn cuffs, clear eyes, sleeves rolled, enough light to see everyone. Hands the best microphone to the person with the quietest voice.</td>
+<td>The success of a room can outlive the host's presence in it.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-design-he-might-overlook">The design he might overlook</h3>
+<p><strong>[I]</strong> I suspect he'd spend longer deciding what his ultimate power looks like than designing how he waits for another person to finish a sentence. Yet his history is full of efforts to find people, get them in a room, understand what they mean and improve what happens next. The desire to be extraordinary is explicit. The amount of attention paid to making participation easier is quieter.</p>
+<p><strong>[D]</strong> Give him a second chair. Early on, the coat sits in it, playing the fantasy of the person he thinks he should become. When a guest arrives, he lifts the coat off the chair without ceremony. No music cue. No transformation. That's the shot I'd use to end the trailer.</p>
+<hr />
+</article></details>
+<details id="chapter-9"><summary>9 / Final recommendation and build sheet</summary><article><h3 id="commission-c-with-a-underneath">Commission C, with A underneath</h3>
+<p><strong>Working title</strong> — <em>Vaigotaku the Scientist and the Overqualified Coat</em>. Use <strong>Vaigotaku</strong> as the display name. Keep the title for the pitch until he approves it. The entire pitch should survive translation into one silent gesture. The coat confidently points, the young man thinks, then gently lowers its sleeve.</p>
+<p><strong>Art-direction decision [D].</strong> Start with a stylized 3D bust and an illustrated, two-step shadow treatment. This is a proposed route for a developer-led prototype. If a working 2D rig already exists, preserve it and use separate lapel and projected-sleeve layers. The core mechanic requires controllable shapes, independent timing and good facial tracking. It can work in either medium.</p>
+<h3 id="model-sheet-for-illustration-and-sculpt">Model sheet for illustration and sculpt</h3>
+<ol type="1">
+<li><strong>Proportions.</strong> Start around 7.5 heads tall for a full-body study, gently sloping shoulders, long relaxed lines, adult hands. In the bust, allow the coat to extend roughly a palm beyond the natural shoulder on the wearer's left. The other side follows the body. Check both mirrored and unmirrored stream layouts.</li>
+<li><strong>Head.</strong> Prioritize brow visibility, an articulate mouth and soft cheek transitions. Size the eyes for readable lids without erasing the bridge of the nose. Keep a little asymmetry in the resting fringe. Neutral must read as interested even when the mouth is closed. Make no final complexion or face-proportion decision from prose.</li>
+<li><strong>Hair.</strong> Three major masses, a loose crown, two irregular curtains and a lower wave curling outward near the collar. Split these into approximately seven controllable locks for the prototype. Put a small open-loop clip above the wearer's right temple. One thin stray lock can cross an outer brow. Keep pupil centres and the inner brows visible at common camera angles. Retain the same part in music mode.</li>
+<li><strong>Eyes and glasses.</strong> Start with muted storm blue and a single rectangular window reflection. Treat both as editable. Clear frames sit low enough to preserve the brows. Test without lenses and disable opaque glare. On a serious stream, nothing supernatural happens inside the eyes.</li>
+<li><strong>Clothing.</strong> Cream fine-rib crewneck. Matte ink-blue commuter coat, roomy through the arm, high split back, raglan seams and one turned lapel. A cold-blue woven lining carries three broad routes at bust scale. Orange repair thread surrounds a deliberate gap. A zip pull looks like a punched ticket. The coat should look perfectly plausible on a windy walk before it moves.</li>
+<li><strong>Hands and feet.</strong> Short clean nails with a restrained clear sheen. Fingers capable of pinching a page, indicating a single point and releasing it. Loose charcoal trousers gathering lightly above practical grey running shoes. No visible brand marks.</li>
+<li><strong>Back view.</strong> The coat's centre seam forks around a small unstitched oval at the shoulder blades. The lining can be seen through it when the wind catches the opening. Use the same oval as the channel icon. No additional crest, orbiting atom, slogan or floating user interface.</li>
+<li><strong>Graphic hierarchy.</strong> Face first, broad asymmetric collar second, orange ticket third. Rough costume colour coverage of 65% ink, 23% cream, 10% cold blue, 2% orange. Hair and skin sit outside that estimate. Use a crisp shadow under the fringe, softer light across the cheeks, broad fabric highlights. The orange thread can disappear at thumbnail size. The collar must survive.</li>
+</ol>
+<h3 id="the-trick-that-makes-the-coat-work">The trick that makes the coat work</h3>
+<p><strong>Never implement real prediction.</strong> An unscripted performance gives the program no dependable access to a future gesture. Stage the illusion with paired animation clips. In each clip a flat, ink-coloured extension peels off the far lapel, acts first, then either rejoins the real sleeve or gets contradicted. The wearer's tracked arms stay his. The empty sleeve appears only as a graphic projection. Keep the inside hollow and terminate the shape in a cuff, with no disembodied hand.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Clip</th>
+<th>Proposed timing at normal speed</th>
+<th>End condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Premature certainty</td>
+<td>0–180 ms, projected cuff rises. 180–420 ms, points decisively. At 420 ms offer a small optional body follow-through.</td>
+<td>Hold up to 1.2 s, then settle unless recalled.</td>
+</tr>
+<tr class="even">
+<td>Reconsider</td>
+<td>From current pose, hold 120 ms. Uncurl the tip over 240 ms. Slide it back along its own path for 360 ms.</td>
+<td>Lapel rests slightly flatter for one beat, then returns.</td>
+</tr>
+<tr class="odd">
+<td>Someone else got it</td>
+<td>Over 500 ms a dotted route enters from the guest side. The coat holds still for 300 ms. A solid seam can be added manually after verification.</td>
+<td>Leave the endpoint open. A viewer comment alone never changes evidence status.</td>
+</tr>
+<tr class="even">
+<td>False modesty</td>
+<td>Wearer may look away. Projection takes a 650 ms theatrical bow, notices he isn't joining and rises in 350 ms.</td>
+<td>Cancel immediately if the host goes serious.</td>
+</tr>
+<tr class="odd">
+<td>Off duty</td>
+<td>Lower the collar and hide map light over 600 ms.</td>
+<td>Stable, fully usable for hours. No random reactivation.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Audience readability.</strong> The empty cuff must project outside the shoulder contour, away from the face and away from shared text. Never place a long, finger-like shape behind the head. First test it in pure black silhouette. If it reads as a tentacle, shorten it, square the opening and show a contrasting fold of lining.</p>
+<h3 id="implementation-contract-for-codex">Implementation contract for Codex</h3>
+<p><strong>Proposed internal state.</strong> Adapt names to the existing codebase. Keep modes, temporary actions and tracked face inputs separate.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>Values</th>
+<th>Ownership</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>mode</td>
+<td>desk, stage, offDuty</td>
+<td>Manual, persists until changed</td>
+</tr>
+<tr class="even">
+<td>coatAction</td>
+<td>idle, point, recall, welcome, bow</td>
+<td>One interruptible clip at a time</td>
+</tr>
+<tr class="odd">
+<td>quiet</td>
+<td>true or false</td>
+<td>Highest priority. Hides projections, motion graphics and sound cues. Keeps natural speech and blinks.</td>
+</tr>
+<tr class="even">
+<td>evidence</td>
+<td>pending, reviewed, supported, withdrawn</td>
+<td>Human selection for the current annotation only. Reviewed alone never implies true.</td>
+</tr>
+<tr class="odd">
+<td>guestSide</td>
+<td>left, right, none</td>
+<td>Host layout setting in final screen coordinates</td>
+</tr>
+<tr class="even">
+<td>motionScale</td>
+<td>0 to 1</td>
+<td>User preference. Zero retains manual static poses and removes overshoot.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Minimum controls.</strong> Four rebindable actions. One toggles point and recall, one welcomes an idea, one cycles desk/stage/off duty, one sets quiet immediately. Put bow and ticket review in a secondary menu. Avoid global shortcuts that collide with OBS scene switching. The host has previously explored a one-key capture swap. Make these actions callable independently of the capture layout.</p>
+<p><strong>Rig layers, in order of responsibility</strong></p>
+<ul>
+<li>Head, neck, jaw, gaze, blink, cheeks and brows follow the performer. Support independent inner/outer brows, lid openness, squint, left/right smiles, lip closure, rounded lips, wide vowels and lower-lip contact. Test consonants and vowels with speech he actually uses. Preserve asymmetric smiles.</li>
+<li>Blend speech on the lower face and expression on the upper face. Avoid adding two jaw-open signals together. A blink must close the eye even during a smile. Optional gestures should yield to tracked hands. If only a webcam is available, a small shoulder settle is enough.</li>
+<li>Give the crown minimal movement and the lower waves more follow-through. Add simple cheek and collar collision guides. Avoid idle oscillation driven by tiny tracking noise. Keep clip and glasses attached to stable head transforms.</li>
+<li>A separate coat root owns left and right lapels, the projection base, bend and cuff, and the lining reveal. A skinned ribbon with a shaped sleeve end is adequate. Start with authored poses. Add cloth simulation only where it visibly improves a specific shot.</li>
+<li>Keep the map a separate mask or overlay. Solid and dashed routes must remain distinct in monochrome. No flashing. Audio stings opt in. If tracking drops, ease to a calm neutral, close the projection and suppress automatic performance until stable. Never infer beliefs, anger or agreement from face tracking.</li>
+<li>For a portable export, bake a normal coat silhouette into the base model and keep a plain material fallback. Implement special effects in the chosen host after verifying its import capabilities. Don't assume a custom shader or animation controller will travel with a model export.</li>
+</ul>
+<h3 id="what-the-team-should-deliver-first">What the team should deliver first</h3>
+<p><strong>Pass 1 — identity.</strong> Three bust drawings on the same head, plain human, resting coat, and coat interrupting. Add front, profile, back and three-quarter views, glasses on/off and a monochrome 96 px crop. Compare with the existing avatar when supplied. Choose one continuity feature before committing to topology.</p>
+<p><strong>Pass 2 — acting.</strong> Grey prototype with live speech, blink, brow, one lock and the two coat poses. Record a 20-second test with no lore explanation.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Voice, written for the test</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0–4 s</td>
+<td>“Yo. I think I figured out why they're wrong.”</td>
+<td>Coat points halfway through the sentence.</td>
+</tr>
+<tr class="even">
+<td>4–8 s</td>
+<td>“Wait. Go back one sentence.”</td>
+<td>Eyes return to the text. Cuff stays confidently extended.</td>
+</tr>
+<tr class="odd">
+<td>8–12 s</td>
+<td>“Oh. That's a different claim.”</td>
+<td>Recall. Let the empty beat land.</td>
+</tr>
+<tr class="even">
+<td>12–16 s</td>
+<td>“Okay, whoever noticed that, thank you.”</td>
+<td>Smile toward the guest side. One incoming thread.</td>
+</tr>
+<tr class="odd">
+<td>16–20 s</td>
+<td>“My coat would like to appeal.”</td>
+<td>Face stays serious. The cuff quietly rises again. Cut.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pass 3 — usable stream.</strong> Run ten minutes of reading, one verse of an original song and a conversation with the guest layout mirrored. Test in a corner overlay, a phone-sized portrait crop, on light and dark backgrounds, and with effects disabled. Check for hair passing through lenses, a collar covering the mouth, false jaw movement during silence, and secondary animation tiring the eye. Test quiet mid-clip and tracking loss during point. Nothing should get stranded in midair.</p>
+<p><strong>Acceptance criteria.</strong> A new viewer can describe the disagreement between wearer and coat with the sound off. A serious guest can speak for ten minutes without a cartoon interruption. The model still reads as the same person with the coat removed. He can perform the running joke without letting go of a conversation to operate the rig. If one fails, fix the silhouette or the controls before adding lore.</p>
+<p><strong>Defer</strong> the city fly-through, full-body simulation, procedural music response, extra outfits, intricate map labels and any viewer-controlled animation. They are expansion material. The first expensive thing worth getting right is his listening face.</p>
+<h3 id="missing-information-ranked-by-what-it-changes">Missing information, ranked by what it changes</h3>
+<ol type="1">
+<li><strong>Continuity and likeness.</strong> Current avatar art and a decision about which features are sacred. Is the target recognizable to friends, recognizable to online followers, or deliberately pseudonymous? For a portrait route, obtain approved current front, side and three-quarter references with neutral lighting, natural hair and a smile. For anonymity, use an approved stylized model sheet instead.</li>
+<li><strong>The build already in progress.</strong> Existing Codex work, model format, tracker, runtime, operating targets, hardware performance, need for VR or full body, and whether it is 2D or 3D. Inspect the project before choosing dependencies or replacing work.</li>
+<li><strong>Actual movement and sound.</strong> A short volunteered sample of him explaining something, listening, laughing and singing would clarify pace, asymmetry, gestures and energy. Until then every acting beat is an audition.</li>
+<li><strong>Visual vetoes.</strong> Favourite and forbidden colours, everyday clothes he actually likes, desired degree of softness, masculinity or androgyny, how dark he wants the imagery, which fictional characters he personally identifies with, and what he finds embarrassing. A quick forced choice among the six rough silhouettes would be more informative than a long adjective survey.</li>
+<li><strong>The deciding test.</strong> After a week of ordinary use, which moment did he trigger for his own amusement when nobody was watching? Keep that one even if it contradicts this document.</li>
+</ol>
+</article></details>
+
+</section></main>
+<footer><span>Vadym Sulzhenko · 2026</span><a href="profile.md" download>Profile ↓</a><a href="dossier.md" download>Creative dossier ↓</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('button')],panels=[...document.querySelectorAll('details')];
+const views=[
+['Malmö, Sweden','Vadym<br>Sulzhenko',$('.intro').textContent,'Read my profile','profile','Orbital paths'],
+['Fictional persona','Vaigotaku','I have a photographic memory, sleep two hours a night and study every field at once. My coat has already finished tomorrow’s work.','Meet the coat','chapter-9','Possible futures'],
+['Music & comedy','Вадик<br>Ботан','I record songs in Russian and experiment with hyperpop, guitars and заумка. My latest legal ambition is to sue entropy for damaging the universe.','Explore the music','projects','Vocal harmonics']];
+function draw(n){
+let out='<g stroke="#bbc5cd" stroke-width=".7" fill="none"><circle r="193" stroke-dasharray="2 5"/><path d="M-228 0H228M0 -216V216"/></g><g stroke="#144dcc" fill="none" stroke-width="1.05" transform="rotate(-24)">';
+for(let i=0;i<64;i++){
+let t=i*Math.PI/32,x=Math.cos(t),y=Math.sin(t);
+if(n===0)out+='<ellipse cx="'+(81*x)+'" cy="'+(55*y)+'" rx="112" ry="76" transform="rotate('+(i*5.625)+' '+(81*x)+' '+(55*y)+')"/>';
+if(n===1)out+='<ellipse rx="186" ry="57" transform="rotate('+(i*2.8125)+') translate(0 '+(32*Math.sin(3*t))+')"/>';
+if(n===2)out+='<path d="M-196 '+(40*y)+' C-100 '+(-360*x)+' -65 '+(300*y)+' 0 0 S110 '+(320*x)+' 196 '+(-40*y)+'"/>';
+}
+$('#art').innerHTML=out+'</g><circle cx="142" cy="-130" r="10" fill="#ed6228"/><circle r="4" fill="#152638"/>';
+$('figcaption').textContent='Fig. 0'+(n+1)+'  /  '+views[n][5]
+}
+buttons.forEach((b,n)=>b.onclick=()=>{
+buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));let v=views[n];$('#label').textContent=v[0];$('h1').innerHTML=v[1];$('.intro').textContent=v[2];$('.go').textContent=v[3]+' ↓';$('.go').href='#'+v[4];draw(n)
+});draw(0);
+const input=$('input');
+function search(){
+let q=input.value.trim().toLowerCase(),count=0;
+for(let p of panels){p.hidden=!p.textContent.toLowerCase().includes(q);if(!p.hidden)count++}
+$('#status').textContent=q?(count?count+' matching sections':'No matches. Try “music” or “coat”.'):'';
+}
+input.oninput=search;
+function jump(){
+let p=document.getElementById(location.hash.slice(1));if(!panels.includes(p))return;
+input.value='';search();p.open=true;p.scrollIntoView()
+}
+window.onhashchange=jump;document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>{if(a.hash===location.hash)jump()});jump()
+</script></html>
