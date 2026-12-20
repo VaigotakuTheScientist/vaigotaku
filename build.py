@@ -6,7 +6,7 @@ p=Path('profile.md').read_text().split('## Projects\n')
 a,b=p[1].split('## Timeline\n')
 d=re.split(r'^## (?=\d / )',Path('dossier.md').read_text(),flags=re.M)
 assert len(d)==10
-parts=[('Profile',p[0].split('### The person')[1]),('Projects',a),('Timeline',b),('How to read the dossier',d[0].split('### How to read this')[1])]+[tuple(x.split('\n',1)) for x in d[1:]]
+parts=[('Profile',p[0].split('\n',1)[1]),('Projects',a),('Timeline',b),('How to read the dossier',d[0].split('### How to read this')[1])]+[tuple(x.split('\n',1)) for x in d[1:]]
 body=''
 for i,(title,src) in enumerate(parts):
     key=['profile','projects','timeline','guide'][i] if i<4 else 'chapter-'+str(i-3)

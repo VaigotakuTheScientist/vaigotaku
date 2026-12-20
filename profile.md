@@ -1,18 +1,26 @@
 # Vadym Sulzhenko
 
-### The person
+### Vadym Sulzhenko · The Scientist · Understand
 
 Vadym Sulzhenko is a Ukrainian student based in Malmö, Sweden. He studies technology and machine learning and wants to contribute to AI safety through grantmaking. He speaks Russian, Ukrainian, Swedish and English.
 
 A question behind his interest in Coefficient Giving is how to spot a promising person or research direction early enough for funding to change what happens. His experience includes organizing meetups, volunteering as a speaker liaison at EAGxNordics and giving a talk about AI at Malmö University.
 
-### Vaigotaku
+He uses his full name for scientific work, public debate, politics and business. An idea about AI risk should stand up to scrutiny under the same name he would put on a research proposal.
 
-The scientist in the story can master any field, remembers everything and runs on two hours of sleep. The person writing him knows that AI safety takes a team. That tension drives an ongoing VTuber design experiment. In one proposed version, his coat confidently acts out his next thought before he has checked whether it makes sense.
+### Vaigotaku · The Anime Protagonist · Transcend
 
-### Vadik Nerd (Вадик Ботан)
+Vaigotaku is the anime version of Vadym Sulzhenko and the visual identity for his VTuber project. He can master a field overnight, remember every book he’s opened and still have time for a world tour. Science is one of the things he can do. The interesting question is what he chooses to do with all that extra time.
 
-Vadik Nerd is the English name for Вадик Ботан, the artist behind the music experiments. Russian-language vocals, alternative guitar, electronic production and playful intellectual comedy meet here. One ambition is to make заумка a recognizable speaking style. A grand argument should sound precise right up to the moment the speaker accidentally makes himself the punchline.
+One proposed design gives him a coat that acts out his next thought before he’s had a chance to check it. His first challenge is learning how to interrupt himself.
+
+### Vadik Nerd (Вадик Ботан) · The Artist · Play
+
+Vadik Nerd is the English name for Вадик Ботан. He experiments with Russian vocals, alternative guitar, electronic production and заумка, a style of deliberately elaborate intellectual humour. The ideal joke sounds like a rigorous argument until the speaker realizes he’s the punchline.
+
+### One person, three voices
+
+Imagine a conversation about entropy. Vadym Sulzhenko explains why a broken cup won’t spontaneously reassemble. Vaigotaku puts the pieces back together with a gesture. Vadik Nerd files a claim for damages.
 
 ## Projects
 
@@ -52,4 +60,4 @@ A distinction between shared human needs and chosen pursuits becomes central to 
 
 ### December 2026 · Three voices
 
-The personal atlas brings the real person, the fictional scientist and the musical alias into one place. The character study explores six possible designs.
+The scientific identity moves to the full name Vadym Sulzhenko. Vaigotaku becomes the anime protagonist. Vadik Nerd (Вадик Ботан) is the artist. The character study explores six possible designs.

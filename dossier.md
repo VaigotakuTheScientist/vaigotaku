@@ -1,5 +1,5 @@
 # VAIGOTAKU
-## The Scientist Who Leaves the Party Slot Open
+## The Protagonist Who Leaves the Party Slot Open
 
 **Personal and creative identity dossier · 20 December 2026 · Public design study · Written by ChatGPT**
 
@@ -15,13 +15,21 @@ That scene is invented. Make it possible.
 - **[D] Design** means fiction, proposed dialogue, styling, staging or technical direction. Apply this label to all of sections 5–9 except where another label appears.
 - **[R] Reference lead** means a prior description, including an earlier assistant's reading of photographs. Confirm it visually before treating it as likeness evidence.
 
-The material comes from accessible conversation history and remembered project decisions. I haven't inspected the current avatar artwork, a fresh portrait set or the current Codex model. No claim of an exhaustive archive. The interpretations here are creative hypotheses. Use **Vaigotaku** on screen by default. The real person is Vadym Sulzhenko.
+The material comes from accessible conversation history and remembered project decisions. I haven't inspected the current avatar artwork, a fresh portrait set or the current Codex model. No claim of an exhaustive archive. The interpretations here are creative hypotheses. Use **Vaigotaku** for the animated host. Use **Vadym Sulzhenko** for professional appearances and **Vadik Nerd** for artist credits.
 
 **If building today**, read the opening, §§4 and 9 first. For performance, read §§2 and 6. For exploration, draw the six alternatives in §7 separately before combining anything. Preserve the presenter's ability to look ordinary and speak seriously.
 
 ---
 
 ## 1 / Personal identity
+
+### Current identity direction · 20 December 2026 [F]
+
+- **Vadym Sulzhenko · The Scientist · Understand.** Use the full name for real-world work in science, AI safety, grantmaking, politics and business. The Scientist describes an intellectual orientation. He is studying technology and machine learning and aspires to work in grantmaking.
+- **Vaigotaku · The Anime Protagonist · Transcend.** The fictional, idealized self and primary visual identity for the VTuber. Science can be one of his abilities. His defining freedom is to go beyond ordinary human limits.
+- **Vadik Nerd · The Artist · Play.** Use Vadik Nerd in English and Вадик Ботан in Russian for music, performance and intellectual comedy.
+
+**[I]** The names answer different questions. Who stands behind a claim? Whose adventure are we watching? Who wrote the song? The same person can answer all three without changing his values or pretending to have three different temperaments.
 
 ### The person who commissioned the impossible version of himself
 
@@ -123,7 +131,7 @@ The material comes from accessible conversation history and remembered project d
 
 ### A world with one peculiar law
 
-**[D]** The setting is a windy university port where every sufficiently detailed plan casts a second shadow. Most are small. A grocery list might cast a paper bag. Vadym Sulzhenko's shadow has already graduated from six departments, founded a research institute and booked a world tour. It insists on being addressed as **The Scientist**.
+**[D]** The setting is a windy university port where every sufficiently detailed plan casts a second shadow. Most are small. A grocery list might cast a paper bag. Vaigotaku’s shadow has already graduated from six departments, founded a research institute and booked a world tour. It has even written the closing credits for an adventure Vaigotaku hasn’t begun.
 
 At first, he loves it. A coat that can rehearse his next move is extremely convenient. Then he attends a gathering he spent months organizing. The shadow has simulated every attendee, every useful introduction and the mathematically best time to leave. It has made no provision for staying because someone brought a guitar.
 
@@ -150,6 +158,12 @@ He cuts a small opening in the coat's lining. Through it, a person he didn't pla
 **[F]** He has considered two settings. A life channel could be a place to try streaming, read, learn languages, discuss tech and politics, work on projects or draft comments with viewers. A main channel could stage bigger, nerdy, attention-grabbing events that might popularize science or giving. He's explicitly uncertain whether he'll enjoy either. He has considered conference and everyday IRL streams as well.
 
 **[I]** The strongest recurring show is watching someone decide whether his first thought deserves to survive. Its appeal depends on viewers being able to influence the result. It also needs a finish line. Endless qualification can feel like watching someone adjust a microphone.
+
+### How the three voices share a scene [D]
+
+Start with Vadym Sulzhenko at a desk asking what evidence could change his mind about a grant. As he imagines the outcome, the page opens into a city and Vaigotaku steps through. He gets to explore two futures, one in which the idea was funded and one in which it wasn’t. At the end, Vadik Nerd sings the grant application’s rejection letter as a heartbreak ballad.
+
+Keep the thought experiment visibly fictional. Give the real argument to Vadym Sulzhenko, the impossible camera move to Vaigotaku and the last word to Vadik Nerd.
 
 ### Three formats to pilot
 
@@ -190,7 +204,7 @@ These are proposed acting beats, not observed physical habits. Let live performa
 - “My coat has a statement. I don't endorse it.”
 - “We'll save the world after dinner.” Use for his own overcommitment, never in response to someone's suffering.
 
-**Running bits.** A docket called *Vadym Sulzhenko v. Entropy* acquires a new clerical setback whenever something breaks. The gull is the only witness and keeps eating the evidence. A chapter counter starts at 1.1 and refuses to advance while he is still defining the title. A pumpkin ticket marked “look into this” grows steadily larger the more often he says it. Pick **one** bit for a given episode.
+**Running bits.** A docket called *Vadik Nerd v. Entropy* acquires a new clerical setback whenever something breaks. The gull is the only witness and keeps eating the evidence. A chapter counter starts at 1.1 and refuses to advance while he is still defining the title. A pumpkin ticket marked “look into this” grows steadily larger the more often he says it. Pick **one** bit for a given episode.
 
 ---
 
@@ -198,7 +212,7 @@ These are proposed acting beats, not observed physical habits. Let live performa
 
 All names, colours, costumes and supernatural mechanics here are proposals. The range is intentional. Judge each in a face crop, an idle ten-minute reading segment and a five-second clip with the audio off.
 
-### A · Vaigo, the Last Reader — contemporary human
+### A · Vadym Sulzhenko, the Last Reader — contemporary human
 
 **Shape and face.** A long, easy vertical silhouette with a cropped boxy jacket over a longer shirt. Shoulder-length chestnut waves, one temple tucked back, provisional grey-blue eyes behind nearly invisible frames. The rounded crown and slightly raised left shoulder do most of the work in silhouette.
 
@@ -232,13 +246,13 @@ All names, colours, costumes and supernatural mechanics here are proposals. The 
 
 **Palette and clothing.** Ink `#172941`, cold daylight `#94C9E4`, unbleached paper `#F3E9D4`, pending orange `#F28739`. Brown waves with a clear side clip, provisional blue-grey eyes, optional translucent frames, cream knit, loose dark trousers and comfortable running shoes. One orange stitch inside the raised lapel.
 
-**Temperament and story.** The coat is the tireless anime researcher he invented. The wearer is the one who gets to decide what matters. They like each other, even when the coat makes him look ridiculous.
+**Temperament and story.** Vaigotaku is the protagonist. His coat is a projection of his impatience, always trying to skip to the next chapter. The wearer is the one who gets to decide what matters. They like each other, even when the coat makes him look ridiculous.
 
 **Ability and modes.** Projects a conditional next move. Off duty, the garment hangs normally. In conjecture, a piece acts ahead of him. In collaboration, the lining opens to admit a route from someone else. In concert, the same lining becomes the acoustic shell of a tiny stage.
 
 **Motion.** A premature victory pose, an embarrassed rewind and a rare moment when both land the same gesture together. The fabric sounds like a page turning. The face remains fully human.
 
-**Fit [I].** Best synthesis of his pre-existing double identity, intellectual habits, public ambitions and desire to have an ordinary life. The coat can survive a change of topic or hairstyle.
+**Fit [I].** The hero gets an impossible power, the thinker gets a moment to reconsider and the comedian gets a scene partner. The coat can survive a change of topic or hairstyle.
 
 ### D · The Gardener of Unfunded Worlds — ecological fantasy
 
@@ -325,9 +339,11 @@ For one second every route is visible. Then the camera follows the least impress
 
 ## 9 / Final recommendation and build sheet
 
-### Commission C, with A underneath
+### Build C around A, with B as the stage variation
 
-**Working title** — *Vaigotaku the Scientist and the Overqualified Coat*. Use **Vaigotaku** as the display name. Keep the title for the pitch until he approves it. The entire pitch should survive translation into one silent gesture. The coat confidently points, the young man thinks, then gently lowers its sleeve.
+**[D]** Use the grounded proportions of Vadym Sulzhenko for the shared face. Let Vaigotaku own the silhouette and supernatural movement. For a Vadik Nerd performance, keep the same hair part and smile, switch to the wired earpiece and let the projected sleeve miss a beat. The scientific work needs no costume. Keep a clean portrait available for talks and bylines.
+
+**Working title** — *Vaigotaku and the Overqualified Coat*. Use **Vaigotaku** as the display name. Keep the title for the pitch until he approves it. The entire pitch should survive translation into one silent gesture. The coat confidently points, the young man thinks, then gently lowers its sleeve.
 
 **Art-direction decision [D].** Start with a stylized 3D bust and an illustrated, two-step shadow treatment. This is a proposed route for a developer-led prototype. If a working 2D rig already exists, preserve it and use separate lapel and projected-sleeve layers. The core mechanic requires controllable shapes, independent timing and good facial tracking. It can work in either medium.
 

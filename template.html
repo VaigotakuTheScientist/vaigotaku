@@ -27,16 +27,17 @@ article{max-width:790px;margin:30px auto 64px;overflow-wrap:anywhere}article h3{
 article a{color:var(--blue)}article p,li{margin:0 0 1em}hr{display:none}.scroll{overflow:auto}table{border-collapse:collapse;font-size:15px;min-width:560px}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccd1d6;vertical-align:top}blockquote{margin:24px 0;border-left:3px solid var(--blue);padding-left:22px;font:24px/1.4 Georgia}footer{padding:26px 0 44px;border-top:1px solid;flex-wrap:wrap}
 @media(max-width:750px){header{height:70px}nav{gap:13px;font-size:13px}nav a:first-child{display:none}.brand{font-size:17px}.brand span{margin-right:3px}.hero{grid-template-columns:1fr;padding:40px 0 22px}h1{font-size:clamp(52px,15vw,86px);margin:18px 0}.intro{margin-bottom:14px;min-height:0}figure{max-width:340px;margin:5px auto;width:85%}.keys button{padding:12px 4px;font-size:clamp(15px,4vw,22px);align-self:stretch}.keys button span{font-size:9px;letter-spacing:0}#archive{padding-top:46px}.row{gap:15px}input{width:100%}figcaption{font-size:9px}footer{gap:12px}}
 .keys i{display:inline-block;font:italic .65em Georgia;color:#546476}@media(max-width:750px){.keys i{display:block;font-size:12px}}
+@media(max-width:750px){.keys button span{display:block;min-height:3em}.keys button{align-self:stretch;display:flex;flex-direction:column;align-items:flex-start}}
 </style>
 <header id="top"><a class="brand" href="#top"><span>✳</span> Personal atlas</a><nav><a href="#projects">Projects</a><a href="#archive">Index</a><a href="https://github.com/VaigotakuTheScientist/vaigotaku">GitHub ↗</a></nav></header>
-<main><section class="hero"><div aria-live="polite"><div class="eyebrow" id="label">Malmö, Sweden</div>
+<main><section class="hero"><div aria-live="polite"><div class="eyebrow" id="label">Understand · Malmö, Sweden</div>
 <h1>Vadym<br>Sulzhenko</h1>
 <p class="intro">I study machine learning and AI safety. I want to get better at deciding which people and ideas to fund, especially when the evidence is still thin.</p>
 <a class="go" href="#profile">Read my profile ↓</a></div>
 <figure><svg viewBox="-250 -222 500 444" role="img" aria-label="Mathematical line study" id="art"></svg><figcaption></figcaption></figure></section>
 <div class="keys" role="group" aria-label="Choose a perspective">
-<button aria-pressed="true"><span>01 / Person</span>Vadym Sulzhenko</button>
-<button aria-pressed="false"><span>02 / Scientist</span>Vaigotaku</button>
+<button aria-pressed="true"><span>01 / Scientist</span>Vadym Sulzhenko</button>
+<button aria-pressed="false"><span>02 / Anime protagonist</span>Vaigotaku</button>
 <button aria-pressed="false" ><span>03 / Artist</span>Vadik Nerd <i lang="ru">Вадик Ботан</i></button></div>
 <section id="archive"><div class="row"><h2>Field notes</h2><input type="search" placeholder="Search the atlas…" aria-label="Search the atlas"></div>
 <p id="status" role="status"></p>
@@ -46,18 +47,19 @@ article a{color:var(--blue)}article p,li{margin:0 0 1em}hr{display:none}.scroll{
 <script>
 const $=s=>document.querySelector(s),buttons=[...document.querySelectorAll('button')],panels=[...document.querySelectorAll('details')];
 const views=[
-['Malmö, Sweden','Vadym<br>Sulzhenko',$('.intro').textContent,'Read my profile','profile','Orbital paths'],
-['Fictional persona','Vaigotaku','I have a photographic memory, sleep two hours a night and study every field at once. My coat has already finished tomorrow’s work.','Meet the coat','chapter-9','Possible futures'],
-['Вадик Ботан · Music & comedy','Vadik<br>Nerd','I record songs in Russian and experiment with hyperpop, guitars and заумка. My latest legal ambition is to sue entropy for damaging the universe.','Explore the music','projects','Vocal harmonics']];
+['Understand · Malmö, Sweden','Vadym<br>Sulzhenko',$('.intro').textContent,'Read my profile','profile','Orbital paths'],
+['Transcend · Anime protagonist','Vaigotaku','I’m the anime version of Vadym Sulzhenko. I can live out two possible futures before breakfast. My coat insists it already knows which one to pick.','Explore the character','chapter-9','Beyond the orbit'],
+['Play · Вадик Ботан','Vadik<br>Nerd','I make music in Russian and experiment with hyperpop, guitars and заумка. I’m also suing entropy for damages. The evidence keeps falling apart.','Explore the music','projects','Vocal harmonics']];
 function draw(n){
 let out='<g stroke="#bbc5cd" stroke-width=".7" fill="none"><circle r="193" stroke-dasharray="2 5"/><path d="M-228 0H228M0 -216V216"/></g><g stroke="#144dcc" fill="none" stroke-width="1.05" transform="rotate(-24)">';
 for(let i=0;i<64;i++){
 let t=i*Math.PI/32,x=Math.cos(t),y=Math.sin(t);
 if(n===0)out+='<ellipse cx="'+(81*x)+'" cy="'+(55*y)+'" rx="112" ry="76" transform="rotate('+(i*5.625)+' '+(81*x)+' '+(55*y)+')"/>';
-if(n===1)out+='<ellipse rx="186" ry="57" transform="rotate('+(i*2.8125)+') translate(0 '+(32*Math.sin(3*t))+')"/>';
+if(n===1)out+='<path d="M-163 65 Q'+(-170+i*3)+' '+(-220+i*5)+' 0 0 T210 -72 Q'+(82+i*2)+' '+(140-i*4)+' -163 65"/>';
 if(n===2)out+='<path d="M-196 '+(40*y)+' C-100 '+(-360*x)+' -65 '+(300*y)+' 0 0 S110 '+(320*x)+' 196 '+(-40*y)+'"/>';
 }
-$('#art').innerHTML=out+'</g><circle cx="142" cy="-130" r="10" fill="#ed6228"/><circle r="4" fill="#152638"/>';
+$('#art').setAttribute('aria-label',views[n][5]);
+$('#art').innerHTML=out+'</g><circle cx="'+[142,210,196][n]+'" cy="'+[-130,-72,0][n]+'"  r="10" fill="#ed6228"/><circle r="4" fill="#152638"/>';
 $('figcaption').textContent='Fig. 0'+(n+1)+'  /  '+views[n][5]
 }
 buttons.forEach((b,n)=>b.onclick=()=>{
