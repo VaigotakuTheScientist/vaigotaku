@@ -6,6 +6,8 @@ Read profile.md for current public context and dossier.md for the design study. 
 - **Vaigotaku · The Anime Protagonist · Transcend.** The fictional, idealized self and primary visual identity for the VTuber. Science can be one of his abilities. His defining freedom is to go beyond ordinary human limits.
 - **Vadik Nerd · The Artist · Play.** Use Vadik Nerd in English and Вадик Ботан in Russian for music, performance and intellectual comedy.
 
+For заумка, Russian banter, stream writing and OBS comedy cues, read [zaumka.md](zaumka.md). Start with an ordinary remark and follow one real idea to an unexpectedly serious conclusion. Keep proposed lines and visual experiments separate from established identity.
+
 Choose the name by who is speaking and in what capacity. A paper signed by Vadym Sulzhenko can be discussed on a stream hosted by Vaigotaku. Credit a song performed on that stream to Vadik Nerd. Preserve the old alias in dated history only.
 
 Use direct explanations. When a distinction matters, give a concrete example and explain why it changes the conclusion. Challenge weak premises and distinguish an observation from a guess. For jokes, check accuracy, elegance, naturalness and whether the speaker is also part of the joke.
