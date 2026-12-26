@@ -1,6 +1,6 @@
 # Vadym Sulzhenko
 
-[Personal atlas](https://vaigotakuthescientist.github.io/vaigotaku/) · [Profile](profile.md) · [Creative dossier](dossier.md) · [Guide for AI collaborators](AGENTS.md)
+[Personal atlas](https://vaigotakuthescientist.github.io/vaigotaku/) · [Profile](profile.md) · [Creative dossier](dossier.md) · [Заумка · voice and humour](zaumka.md) · [Guide for AI collaborators](AGENTS.md)
 
 - **Vadym Sulzhenko · The Scientist · Understand.** Use the full name for real-world work in science, AI safety, grantmaking, politics and business. The Scientist describes an intellectual orientation. He is studying technology and machine learning and aspires to work in grantmaking.
 - **Vaigotaku · The Anime Protagonist · Transcend.** The fictional, idealized self and primary visual identity for the VTuber. Science can be one of his abilities. His defining freedom is to go beyond ordinary human limits.
